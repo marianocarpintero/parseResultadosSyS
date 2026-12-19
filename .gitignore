@@ -11,6 +11,8 @@
 /results2json/__pycache__
 /tools/__pycache__
 /pacifico_merge/__pycache__
+*.DS_Store
+
 
 
 
