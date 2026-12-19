@@ -58,6 +58,20 @@ El proyecto está diseñado para ser **determinista, trazable y mantenible**, in
 
 ### Uso normal (PDF / Excel orientado al club Pacífico)
 
+Se requiere usar desde un entorno virtual. Lo primero es activar el entorno virtual con:
+
+```bash
+source .venv/bin/activate
+```
+
+Una vez activado el entorno virtual, nos aseguramos de que están instalados todos los módulos necesarios con 
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Y luego se puede ejecutar la aplicación con:
+
 ```bash
 python jsonResultados.py *.pdf
 python jsonResultados.py resultados.xlsx
